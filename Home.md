@@ -1,7 +1,7 @@
 Welcome to the hangul wiki!
 
 
-# Korean Hangul Romanization
+# Korean Hangul Transliteration
 
 ### Reference Information:
 
