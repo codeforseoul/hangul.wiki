@@ -1,4 +1,10 @@
-Welcome to the hangul wiki!
+Welcome to the hangul project wiki!
+
+
+1. background info on pronouncing the Korean hangul alphabet
+2. implementation of core transliteration engine
+3. applications for embedding the engine
+
 
 
 # Korean Hangul Transliteration
